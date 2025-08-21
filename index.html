@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aprendizado Guiado: Elementos de Mecânica</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f2f5;
+            color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        #app-container {
+            background-color: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 800px;
+            overflow: hidden;
+        }
+
+        header {
+            background-color: #005a9c;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 1.8em;
+        }
+
+        .slide {
+            display: none;
+            padding: 25px 30px;
+            border-bottom: 1px solid #ddd;
+            animation: fadeIn 0.5s;
+        }
+
+        .slide.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .slide h2 {
+            color: #005a9c;
+            border-bottom: 2px solid #005a9c;
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+
+        ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        li {
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+
+        .formula {
+            background-color: #e9ecef;
+            border-left: 4px solid #005a9c;
+            padding: 10px 15px;
+            margin: 10px 0;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 1.1em;
+            color: #333;
+            border-radius: 4px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #005a9c;
+            color: white;
+            font-weight: bold;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        #navigation {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px 30px;
+            background-color: #f7f7f7;
+        }
+
+        .nav-button {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+            transition: background-color 0.3s ease;
+        }
+        
+        .nav-button:hover {
+            background-color: #0056b3;
+        }
+        
+        .nav-button:disabled {
+            background-color: #cccccc;
+            cursor: not-allowed;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="app-container">
+        <header>
+            <h1>Aprendizado Guiado: Elementos Básicos de Mecânica</h1>
+        </header>
+
+        <div class="slide active" id="slide1">
+            <h2>ELEMENTOS BÁSICOS DE MECÂNICA</h2>
+            <p><strong>Definição de Mecânica Aplicada:</strong> É um ramo da Engenharia que procura estabelecer fórmulas e coeficientes compatíveis com a natureza e condição de cada material, com base nos princípios e leis básicas da mecânica teórica.</p>
+            <h3>Algumas definições:</h3>
+            <ul>
+                <li>
+                    <strong>1- Força:</strong> É definida como a ação que um corpo exerce sobre outro, tendendo a mudar ou modificar seus movimentos, posição, tamanho ou forma.
+                    <div class="formula">F = m . a</div>
+                </li>
+                <li>
+                    <strong>2- Trabalho:</strong> O trabalho está associado a um movimento e a uma força. Toda vez que uma força atua sobre um corpo produzindo movimento, realizou-se trabalho.
+                    <div class="formula">T = F . d</div>
+                </li>
+                <li>
+                    <strong>3- Torque:</strong> É um momento de força que tende a produzir ou que produz rotação. É o produto de uma força por um raio.
+                    <div class="formula">τ = F . r</div>
+                </li>
+            </ul>
+        </div>
+
+        <div class="slide" id="slide2">
+            <h2>ELEMENTOS BÁSICOS DE MECÂNICA (Continuação)</h2>
+            <ul>
+                <li>
+                    <strong>4- Potência:</strong> É definido como a quantidade de trabalho realizado numa unidade de tempo.
+                    <div class="formula">P = T / t = (F . d) / t = F . V</div>
+                </li>
+                <li>
+                    <strong>5- Inércia:</strong> É a resistência que todos os corpos materiais opõem a uma mudança de movimento.
+                </li>
+                <li>
+                    <strong>6- Peso (carga):</strong> É a força gravitacional de atração exercida pela terra sobre um corpo. Força na vertical (carga). (g = 9,8 m/s²)
+                    <div class="formula">P = m . g</div>
+                </li>
+                <li>
+                    <strong>7- Força Centrífuga:</strong> É a força que aparece na direção radial, quando um corpo está em movimento curvilíneo.
+                    <div class="formula">Fc = (m . V²) / r</div>
+                    <div class="formula">V = (2 . π . r . n) / 60</div>
+                </li>
+            </ul>
+        </div>
+
+        <div class="slide" id="slide3">
+            <h2>SISTEMAS DE UNIDADES</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Unidades</th>
+                        <th>Sistema Técnico</th>
+                        <th>Sistema Internacional (SI)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Comprimento</td>
+                        <td>m</td>
+                        <td>m</td>
+                    </tr>
+                    <tr>
+                        <td>Força</td>
+                        <td>Kgf</td>
+                        <td>N</td>
+                    </tr>
+                    <tr>
+                        <td>Tempo</td>
+                        <td>s</td>
+                        <td>s</td>
+                    </tr>
+                    <tr>
+                        <td>Massa</td>
+                        <td>utm</td>
+                        <td>Kg</td>
+                    </tr>
+                    <tr>
+                        <td>Velocidade</td>
+                        <td>m/s</td>
+                        <td>m/s</td>
+                    </tr>
+                    <tr>
+                        <td>Trabalho</td>
+                        <td>m.Kgf</td>
+                        <td>N.m = J</td>
+                    </tr>
+                    <tr>
+                        <td>Potência</td>
+                        <td>Kgf.m/s</td>
+                        <td>J/s = W</td>
+                    </tr>
+                    <tr>
+                        <td>Torque</td>
+                        <td>m.Kgf</td>
+                        <td>m.N</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="slide" id="slide4">
+            <h2>Algumas Relações e Conversões</h2>
+            <ul>
+                <li><div class="formula">1 utm = 9,8 Kg</div></li>
+                <li><div class="formula">1 Kgf = 9,8 N</div></li>
+                <li><div class="formula">1 pé (ft) = 0,3048 m</div></li>
+                <li><div class="formula">1 libra (lb) = 0,4536 Kgf</div></li>
+                <li><div class="formula">1 polegada (in) = 25,4 mm</div></li>
+                <li><div class="formula">1 cv = 75 Kgf.m/s</div></li>
+                <li><div class="formula">1 Hp = 76 Kgf.m/s</div></li>
+                <li><div class="formula">1 cv = 735.5 W = 0,7355 kW</div></li>
+                <li><div class="formula">1 Hp = 745.0 W = 0,745 kW</div></li>
+            </ul>
+        </div>
+
+        <div id="navigation">
+            <button class="nav-button" id="prevBtn" onclick="changeSlide(-1)">Anterior</button>
+            <button class="nav-button" id="nextBtn" onclick="changeSlide(1)">Próximo</button>
+        </div>
+    </div>
+
+    <script>
+        let currentSlideIndex = 0;
+        const slides = document.querySelectorAll('.slide');
+        const prevButton = document.getElementById('prevBtn');
+        const nextButton = document.getElementById('nextBtn');
+        const totalSlides = slides.length;
+
+        function showSlide(index) {
+            slides.forEach((slide, i) => {
+                slide.classList.toggle('active', i === index);
+            });
+            updateButtons();
+        }
+
+        function changeSlide(direction) {
+            const newIndex = currentSlideIndex + direction;
+            if (newIndex >= 0 && newIndex < totalSlides) {
+                currentSlideIndex = newIndex;
+                showSlide(currentSlideIndex);
+            }
+        }
+
+        function updateButtons() {
+            prevButton.disabled = currentSlideIndex === 0;
+            nextButton.disabled = currentSlideIndex === totalSlides - 1;
+        }
+
+        // Initialize the first slide
+        document.addEventListener('DOMContentLoaded', () => {
+            showSlide(currentSlideIndex);
+        });
+    </script>
+
+</body>
+</html>
